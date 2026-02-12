@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claude Code教材 - サンプルサイト一覧</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', sans-serif; color: #333; background: #f5f5f5; min-height: 100vh; }
+    .container { max-width: 800px; margin: 0 auto; padding: 48px 24px; }
+    h1 { font-size: 28px; margin-bottom: 8px; color: #1a237e; }
+    .subtitle { color: #666; margin-bottom: 32px; font-size: 15px; }
+    .notice { background: #fff3e0; border: 1px solid #ffcc80; border-radius: 8px; padding: 16px; margin-bottom: 32px; font-size: 14px; color: #e65100; }
+    .site-list { display: flex; flex-direction: column; gap: 16px; }
+    .site-card { background: white; border-radius: 8px; padding: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); transition: box-shadow 0.2s; }
+    .site-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
+    .site-card h2 { font-size: 20px; margin-bottom: 8px; }
+    .site-card p { color: #666; font-size: 14px; margin-bottom: 12px; }
+    .site-card a { display: inline-block; padding: 8px 20px; background: #1a237e; color: white; text-decoration: none; border-radius: 4px; font-size: 14px; }
+    .site-card a:hover { background: #283593; }
+    .site-card-a h2 { color: #1a237e; }
+    .site-card-b h2 { color: #00695c; }
+    .site-card-c h2 { color: #4a148c; }
+    .site-card-b a { background: #00695c; }
+    .site-card-b a:hover { background: #00796b; }
+    .site-card-c a { background: #4a148c; }
+    .site-card-c a:hover { background: #6a1b9a; }
+    footer { text-align: center; padding: 32px; color: #999; font-size: 13px; }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Claude Code教材 サンプルサイト</h1>
+  <p class="subtitle">Lesson 4「ブラウザ自動操作」で使用するダミーECサイト一覧です。</p>
+
+  <div class="notice">
+    ※ これらは教材用のサンプルサイトです。実際の商品販売は行っていません。掲載されている価格・商品情報はすべて架空のものです。
+  </div>
+
+  <div class="site-list">
+    <div class="site-card site-card-a">
+      <h2>Shop A: テックプラザ（TechPlaza）</h2>
+      <p>家電・ガジェット専門のオンラインストア。標準的な価格設定で幅広い商品を取り扱い。</p>
+      <a href="shop-a/">サイトを見る →</a>
+    </div>
+
+    <div class="site-card site-card-b">
+      <h2>Shop B: デジタルマート（DigitalMart）</h2>
+      <p>最安値に挑戦するデジタル機器専門ショップ。タイムセールや割引が特徴。</p>
+      <a href="shop-b/">サイトを見る →</a>
+    </div>
+
+    <div class="site-card site-card-c">
+      <h2>Shop C: エレクトロワールド（ElectroWorld）</h2>
+      <p>暮らしを豊かにするデジタルストア。ポイント還元が手厚く、中間的な価格帯。</p>
+      <a href="shop-c/">サイトを見る →</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  &copy; 2025 Claude Code教材サンプル. ※教材用のサンプルサイトです。
+</footer>
+
+</body>
+</html>
